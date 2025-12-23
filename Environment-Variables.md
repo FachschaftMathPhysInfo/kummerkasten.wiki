@@ -8,8 +8,8 @@ Kummerkasten uses several environment variables to determine what to do when sta
 |`POSTGRES_HOST`| hostname used in the database connection string. Most likely the name of the postgres service| - |
 |`POSTGRES_PORT`| you guessed it! The database port.| - |
 |`POSTGRES_DB`| the name of the database created in the postgres service| - |
-|`ENV`: either `DEV` or `PROD`. If you do not develop, you most likely want to use the later| - |
-|`PUBLIC_DOMAIN`: Domain under which the service is reachable, important for cookie security| - |
+|`ENV`| either `DEV` or `PROD`. If you do not develop, you most likely want to use the later| - |
+|`PUBLIC_DOMAIN`| Domain under which the service is reachable, important for cookie security| - |
 
 ## Optional Variables
 | Variable Name | Description | Default |
