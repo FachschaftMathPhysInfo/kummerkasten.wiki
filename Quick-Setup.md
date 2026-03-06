@@ -13,7 +13,7 @@ We provide an example `docker-compose.yml` [here](https://github.com/FachschaftM
 
 It can be deployed as-is, but you will most likely have to change the external port.
 
-### Configuring your .env
+### Configure your .env
 The project provides the empty `.env` [here](github.com/FachschaftMathPhysInfo/kummerkasten/blob/main/.env)
 
 The following is an example **DO NOT USE THE SAME CREDENTIALS**
