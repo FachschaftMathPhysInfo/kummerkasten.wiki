@@ -18,6 +18,8 @@ The file must be mounted into `/app/config.json`
 | system.domain | valid domain | The domain under which the software is served |
 | system.mode | `PROD \| DEV` | In which environment mode should the software start, `DEV` seeds the database with example data and is less secure |
 | system.pepper | any string | used to scramble the hash, see e.g. [OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#peppering) |
+| system.frontend.default_language | `en` \| `de` | The default language used, if no language cookie is set |
+|system.frontend.max_inputs.x| positive integers | The maximum allowed number of characters in each field. 0 will use the defaults |
 
 ## Important Notes
 * All values in this file are overridden, if the value is present es ENV-Variable
